@@ -86,6 +86,16 @@ Deleting the resource group removes the Foundry resource, the project, and the m
 
 The general-purpose model summarized the review in a single paragraph through a natural language prompt. The Azure Language tools returned structured results for language detection and PII redaction without any prompt: the language of the label text was detected, and the invoice was analyzed to find the personal data it contains.
 
+## Lessons Learned
+
+- General-purpose language models can perform text analysis tasks, such as summarizing text, extracting named entities, and classifying sentiment, using natural language prompts.
+- Instructions tell the model which task to perform, so the same model can be reused for different analysis jobs.
+- Azure Language in Foundry Tools offers purpose-built analyzers that return structured and predictable results, which suits automated pipelines better than free-form model output.
+- Detecting the language of a text is often the first step of a workflow, so that the text can be routed to the most appropriate model or agent.
+- PII redaction helps organizations comply with privacy policies and laws by finding data such as names, addresses, phone numbers, and email addresses.
+- Foundry provides sample code for some Azure Language features, but using it requires an endpoint and a key, which are credentials that should be kept in environment variables and never committed or shown in screenshots.
+- Deleting the resource group removes the project and everything it contains.
+
 ## References
 
 - [Official AI-901 lab instructions - Get started with text analysis in Microsoft Foundry](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/03b-text-analysis.html)
