@@ -72,6 +72,16 @@ The PII detected in the invoice: TODO the entities found.
 
 The **Code** tab shows sample Python code for the PII feature, which uses the Text Analytics client of the Azure AI libraries to call the service. It needs the endpoint and the key of the Language resource, so the code is not included here and those values are not shown.
 
+### 7. Clean up
+
+1. In the Azure portal, open the resource group used for the lab.
+2. Select **Delete resource group**.
+3. Type the resource group name to confirm and select **Delete**.
+
+Deleting the resource group removes the Foundry resource, the project, and the model deployment, which avoids unnecessary charges.
+
+![Resource group deleted](assets/screenshots/08-resource-group-deleted.png)
+
 ## References
 
 - [Official AI-901 lab instructions - Get started with text analysis in Microsoft Foundry](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/03b-text-analysis.html)
