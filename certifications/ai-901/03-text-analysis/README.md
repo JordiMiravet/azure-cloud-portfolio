@@ -31,6 +31,15 @@ The instructions, the prompt, and the summary generated:
 
 ![Text summary](assets/screenshots/02-text-summary.png)
 
+### 3. Explore the Azure Language tools
+
+1. In the Foundry portal, open the **Build** page and select **Services**, without saving the model configuration if prompted.
+2. Review the available services, which include Language services for language detection and PII redaction.
+
+The services available:
+
+![Foundry AI services](assets/screenshots/03-foundry-ai-services.png)
+
 ## References
 
 - [Official AI-901 lab instructions - Get started with text analysis in Microsoft Foundry](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/03b-text-analysis.html)
