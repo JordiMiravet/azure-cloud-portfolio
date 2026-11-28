@@ -68,6 +68,10 @@ The PII detected in the invoice: TODO the entities found.
 
 ![PII detection of the invoice](assets/screenshots/07-pii-redaction-invoice.png)
 
+### 6. Review the sample code
+
+The **Code** tab shows sample Python code for the PII feature, which uses the Text Analytics client of the Azure AI libraries to call the service. It needs the endpoint and the key of the Language resource, so the code is not included here and those values are not shown.
+
 ## References
 
 - [Official AI-901 lab instructions - Get started with text analysis in Microsoft Foundry](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/03b-text-analysis.html)
