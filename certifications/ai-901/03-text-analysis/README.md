@@ -42,17 +42,26 @@ The services available:
 
 ### 4. Detect the language of a text
 
-1. In the list of services, select **Language** and then **Language detection**.
-2. Select one of the sample documents and select **Detect**.
-3. Edit the input and enter the text of a label found on a vintage computer, then detect its language again.
+1. In Microsoft Foundry, open **Services** and select **Language**.
+2. Open the **Language Detection** playground.
+3. Select a sample and attempt to detect its language.
+4. The playground returned an API compatibility error:
 
-The language detected in a sample document:
+   `API called Language-2025-05-15-preview not matching any APIs in resource.`
 
-![Language detection of a sample](assets/screenshots/04-language-detection-sample.png)
+5. To troubleshoot the issue, I attempted to create a separate Azure Language resource in the same resource group. However, Azure Marketplace returned a validation error:
 
-The language detected in the label text: TODO language detected and confidence.
+   `Validation failed. Required information is missing or not valid.`
 
-![Language detection of the label](assets/screenshots/05-language-detection-label.png)
+The Language Detection operation could not be completed due to these configuration issues.
+
+The error encountered in the Language Detection playground:
+
+![Language API compatibility error](assets/screenshots/04-language-api-error.png)
+
+The Azure Language resource creation validation error:
+
+![Azure Language resource validation error](assets/screenshots/05-language-resource-validation-error.png)
 
 ### 5. Identify PII in a text
 
