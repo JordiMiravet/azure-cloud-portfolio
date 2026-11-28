@@ -54,6 +54,20 @@ The language detected in the label text: TODO language detected and confidence.
 
 ![Language detection of the label](assets/screenshots/05-language-detection-label.png)
 
+### 5. Identify PII in a text
+
+1. On the same playground, change the type to **Text PII Redaction**.
+2. Select a sample document and select **Detect**.
+3. Edit the input and enter the text of a sales invoice provided by the exercise, then run the detection again.
+
+The PII detected in a sample document:
+
+![PII detection of a sample](assets/screenshots/06-pii-redaction-sample.png)
+
+The PII detected in the invoice: TODO the entities found.
+
+![PII detection of the invoice](assets/screenshots/07-pii-redaction-invoice.png)
+
 ## References
 
 - [Official AI-901 lab instructions - Get started with text analysis in Microsoft Foundry](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/03b-text-analysis.html)
