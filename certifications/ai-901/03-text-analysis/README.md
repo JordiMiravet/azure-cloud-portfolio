@@ -22,6 +22,15 @@ The model deployed:
 
 ![Model deployed](assets/screenshots/01-model-deployed.png)
 
+### 2. Summarize text with a general-purpose model
+
+1. In the playground, change the **Instructions** so the model acts as an assistant that analyzes and summarizes text.
+2. Send a prompt asking for a single short paragraph that summarizes a review of the Commodore 64 home computer, using the review text provided by the exercise.
+
+The instructions, the prompt, and the summary generated:
+
+![Text summary](assets/screenshots/02-text-summary.png)
+
 ## References
 
 - [Official AI-901 lab instructions - Get started with text analysis in Microsoft Foundry](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/03b-text-analysis.html)
