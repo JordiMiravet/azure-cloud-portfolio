@@ -40,6 +40,20 @@ The services available:
 
 ![Foundry AI services](assets/screenshots/03-foundry-ai-services.png)
 
+### 4. Detect the language of a text
+
+1. In the list of services, select **Language** and then **Language detection**.
+2. Select one of the sample documents and select **Detect**.
+3. Edit the input and enter the text of a label found on a vintage computer, then detect its language again.
+
+The language detected in a sample document:
+
+![Language detection of a sample](assets/screenshots/04-language-detection-sample.png)
+
+The language detected in the label text: TODO language detected and confidence.
+
+![Language detection of the label](assets/screenshots/05-language-detection-label.png)
+
 ## References
 
 - [Official AI-901 lab instructions - Get started with text analysis in Microsoft Foundry](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/03b-text-analysis.html)
