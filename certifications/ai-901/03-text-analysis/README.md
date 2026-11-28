@@ -45,17 +45,28 @@ The services available:
 1. In Microsoft Foundry, open **Services** and select **Language**.
 2. Open the **Language Detection** playground.
 3. Select a sample and attempt to detect its language.
-4. The playground returned an API compatibility error:
 
-   `API called Language-2025-05-15-preview not matching any APIs in resource.`
+During the first attempt, the playground returned the following API compatibility error:
 
-5. To troubleshoot the issue, I attempted to create a separate Azure Language resource in the same resource group. However, Azure Marketplace returned a validation error:
+`API called Language-2025-05-15-preview not matching any APIs in resource.`
+
+#### Troubleshooting
+
+During a second attempt, I tried several troubleshooting steps to resolve the issue:
+
+1. Reviewed the Language Detection playground configuration, including the API version and model version.
+2. Tested the detection functionality with manually entered text instead of relying on the sample documents.
+3. Attempted to create a separate Azure Language resource in the same resource group through Azure Marketplace.
+4. The resource creation process returned the following validation error:
 
    `Validation failed. Required information is missing or not valid.`
 
-The Language Detection operation could not be completed due to these configuration issues.
+5. Checked the existing Azure resources and confirmed that the resource group contained the Microsoft Foundry resource, Application Insights and Log Analytics, but no separate Azure Language resource.
+6. Signed out of Microsoft Foundry and attempted to start a new session using the XtremeLabs environment.
 
-The error encountered in the Language Detection playground:
+Despite these troubleshooting attempts, the Language Detection functionality could not be verified successfully.
+
+The API compatibility error:
 
 ![Language API compatibility error](assets/screenshots/04-language-api-error.png)
 
