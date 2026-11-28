@@ -82,6 +82,10 @@ Deleting the resource group removes the Foundry resource, the project, and the m
 
 ![Resource group deleted](assets/screenshots/08-resource-group-deleted.png)
 
+## Result
+
+The general-purpose model summarized the review in a single paragraph through a natural language prompt. The Azure Language tools returned structured results for language detection and PII redaction without any prompt: the language of the label text was detected, and the invoice was analyzed to find the personal data it contains.
+
 ## References
 
 - [Official AI-901 lab instructions - Get started with text analysis in Microsoft Foundry](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/03b-text-analysis.html)
