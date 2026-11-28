@@ -61,18 +61,20 @@ During a second attempt, I tried several troubleshooting steps to resolve the is
 
    `Validation failed. Required information is missing or not valid.`
 
-5. Checked the existing Azure resources and confirmed that the resource group contained the Microsoft Foundry resource, Application Insights and Log Analytics, but no separate Azure Language resource.
-6. Signed out of Microsoft Foundry and attempted to start a new session using the XtremeLabs environment.
-
-Despite these troubleshooting attempts, the Language Detection functionality could not be verified successfully.
-
 The API compatibility error:
 
 ![Language API compatibility error](assets/screenshots/04-language-api-error.png)
 
+5. Checked the existing Azure resources and confirmed that the resource group contained the Microsoft Foundry resource, Application Insights and Log Analytics, but no separate Azure Language resource.
+
+
 The Azure Language resource creation validation error:
 
 ![Azure Language resource validation error](assets/screenshots/05-language-resource-validation-error.png)
+
+6. Signed out of Microsoft Foundry and attempted to start a new session using the XtremeLabs environment.
+
+Despite these troubleshooting attempts, the Language Detection functionality could not be verified successfully.
 
 ### 5. Identify PII in a text
 
