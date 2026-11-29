@@ -81,11 +81,7 @@ The playground returned a similar error, this time for another API version:
 
 The PII redaction could not be verified either.
 
-### 6. Review the sample code
-
-The **Code** tab shows sample Python code for the PII feature, which uses the Text Analytics client of the Azure AI libraries to call the service. It needs the endpoint and the key of the Language resource, so the code is not included here and those values are not shown.
-
-### 7. Clean up
+### 6. Clean up
 
 1. In the Azure portal, open the resource group used for the lab.
 2. Select **Delete resource group**.
@@ -93,7 +89,7 @@ The **Code** tab shows sample Python code for the PII feature, which uses the Te
 
 Deleting the resource group removes the Foundry resource, the project, and the model deployment, which avoids unnecessary charges.
 
-![Resource group deleted](assets/screenshots/08-resource-group-deleted.png)
+![Resource group deleted](assets/screenshots/07-resource-group-deleted.png)
 
 ## Result
 
