@@ -17,7 +17,7 @@ Model used: `gpt-4.1-mini`. The model suggested by the exercise could not be dep
 
 ### 1. Create a Foundry project and deploy a model
 
-1. Open [Microsoft Foundry](https://ai.azure.com) and create a project with a unique name. In **Advanced options**, set the Foundry resource name, the subscription, a new resource group named `TODO resource group`, and a recommended region.
+1. Open [Microsoft Foundry](https://ai.azure.com) and create a project with a unique name. In **Advanced options**, set the Foundry resource name, the subscription, a new resource group named `XVGroup92217`, and a recommended region.
 2. In the **Catalog**, search for the model and select **Deploy** with the default settings.
 3. When the deployment finishes, the chat playground opens.
 
