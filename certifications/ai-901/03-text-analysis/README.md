@@ -112,4 +112,4 @@ The lab was partially completed.
 
 - [Official AI-901 lab instructions - Get started with text analysis in Microsoft Foundry](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/03b-text-analysis.html)
 - [Exercise - Get started with text analysis in Microsoft Foundry (Microsoft Learn)](https://learn.microsoft.com/training/modules/get-started-text-analysis-azure/5-exercise)
-- [PII entity categories supported by Azure Language](https://learn.microsoft.com/azure/ai-services/language-service/personally-identifiable-information/concepts/entity-categories-list)
+- [What's new in Azure Language in Foundry Tools](https://learn.microsoft.com/azure/ai-services/language-service/whats-new)
