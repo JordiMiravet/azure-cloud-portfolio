@@ -68,45 +68,18 @@ The validation error when creating the Language resource:
 
 The error persisted after these steps, so the language detection could not be verified. The cause was not confirmed.
 
-#### Troubleshooting
-
-During a second attempt, I tried several troubleshooting steps to resolve the issue:
-
-1. Reviewed the Language Detection playground configuration, including the API version and model version.
-2. Tested the detection functionality with manually entered text instead of relying on the sample documents.
-3. Attempted to create a separate Azure Language resource in the same resource group through Azure Marketplace.
-4. The resource creation process returned the following validation error:
-
-   `Validation failed. Required information is missing or not valid.`
-
-The API compatibility error:
-
-![Language API compatibility error](assets/screenshots/04-language-api-error.png)
-
-5. Checked the existing Azure resources and confirmed that the resource group contained the Microsoft Foundry resource, Application Insights and Log Analytics, but no separate Azure Language resource.
-
-
-The Azure Language resource creation validation error:
-
-![Azure Language resource validation error](assets/screenshots/05-language-resource-validation-error.png)
-
-6. Signed out of Microsoft Foundry and attempted to start a new session using the XtremeLabs environment.
-
-Despite these troubleshooting attempts, the Language Detection functionality could not be verified successfully.
-
-### 5. Identify PII in a text
+### 5. Identify PII in a text (not verified)
 
 1. On the same playground, change the type to **Text PII Redaction**.
 2. Select a sample document and select **Detect**.
-3. Edit the input and enter the text of a sales invoice provided by the exercise, then run the detection again.
 
-The PII detected in a sample document:
+The playground returned a similar error, this time for another API version:
 
-![PII detection of a sample](assets/screenshots/06-pii-redaction-sample.png)
+`API called Language-2026-05-01 not matching any APIs in resource.`
 
-The PII detected in the invoice: TODO the entities found.
+![PII redaction error](assets/screenshots/06-pii-redaction-error.png)
 
-![PII detection of the invoice](assets/screenshots/07-pii-redaction-invoice.png)
+The PII redaction could not be verified either.
 
 ### 6. Review the sample code
 
