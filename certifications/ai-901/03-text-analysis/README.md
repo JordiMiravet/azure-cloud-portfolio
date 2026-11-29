@@ -28,7 +28,7 @@ The model deployed:
 ### 2. Summarize text with a general-purpose model
 
 1. In the playground, change the **Instructions** so the model acts as an assistant that analyzes and summarizes text.
-2. Send a prompt asking for a single short paragraph that summarizes a review of the Commodore 64 home computer, using the review text provided by the exercise.
+2. Send a prompt asking for a single short paragraph that summarizes a short review of a fictional home computer.
 
 The instructions, the prompt, and the summary generated:
 
