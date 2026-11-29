@@ -6,9 +6,12 @@ This lab explores two approaches to text analysis in Microsoft Foundry: a genera
 
 Based on the official exercise: [Get started with text analysis in Microsoft Foundry](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/03b-text-analysis.html).
 
-Region used: TODO region.
+> **Note:** the Azure Language tools (language detection and PII redaction) could not be verified in this environment because of API errors. The attempts made are documented in steps 4 and 5.
 
-Model used: TODO model and deployment name.
+Region used: Spain Central.
+
+Model used: `gpt-4.1-mini`. The model suggested by the exercise could not be deployed, so a different chat-enabled `gpt` model was used, as the exercise allows.
+
 
 ## Steps
 
