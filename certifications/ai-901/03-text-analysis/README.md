@@ -101,12 +101,11 @@ The lab was partially completed.
 
 ## Lessons Learned
 
-- General-purpose language models can perform text analysis tasks, such as summarizing text, extracting named entities, and classifying sentiment, using natural language prompts.
-- Instructions tell the model which task to perform, so the same model can be reused for different analysis jobs.
-- Azure Language in Foundry Tools offers purpose-built analyzers that return structured and predictable results, which suits automated pipelines better than free-form model output.
-- Detecting the language of a text is often the first step of a workflow, so that the text can be routed to the most appropriate model or agent.
-- PII redaction helps organizations comply with privacy policies and laws by finding data such as names, addresses, phone numbers, and email addresses.
-- Foundry provides sample code for some Azure Language features, but using it requires an endpoint and a key, which are credentials that should be kept in environment variables and never committed or shown in screenshots.
+- General-purpose language models can perform text analysis tasks, such as summarizing text, using natural language prompts, and instructions tell the model which task to perform.
+- The exercise presents Azure Language in Foundry Tools as a set of purpose-built analyzers that return structured results, such as language detection and PII redaction.
+- Both Language playgrounds returned the error `not matching any APIs in resource`, with different API versions, which suggests that the Language APIs used by the playgrounds were not available in this resource. The cause was not confirmed.
+- Creating a separate Language resource from Azure Marketplace was not a workaround in this environment.
+- When a tool fails, it is worth keeping the error message and a screenshot, recording what was tried, and stating clearly what could not be verified.
 - Deleting the resource group removes the project and everything it contains.
 
 ## References
