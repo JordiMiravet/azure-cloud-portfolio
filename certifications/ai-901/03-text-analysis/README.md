@@ -93,7 +93,11 @@ Deleting the resource group removes the Foundry resource, the project, and the m
 
 ## Result
 
-The general-purpose model summarized the review in a single paragraph through a natural language prompt. The Azure Language tools returned structured results for language detection and PII redaction without any prompt: the language of the label text was detected, and the invoice was analyzed to find the personal data it contains.
+The lab was partially completed.
+
+- **Text summary:** the general-purpose model summarized the review in a single paragraph through a natural language prompt.
+- **Language detection:** not verified, because of the API error described in step 4.
+- **PII redaction:** not verified, because the playground returned a similar API error.
 
 ## Lessons Learned
 
