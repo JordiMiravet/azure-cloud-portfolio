@@ -73,3 +73,7 @@ Deleting the resource group removes the Foundry resource, the project, the model
 
 ![Resource group deleted](assets/screenshots/06-resource-group-deleted.png)
 
+## Result
+
+The agent answered correctly in text mode. After enabling Voice mode, a speech session was held with it: the spoken questions were recognized, the answers were returned as speech, and the conversation transcript was displayed at the end.
+
