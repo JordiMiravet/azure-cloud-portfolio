@@ -44,3 +44,17 @@ The Voice mode configuration:
 
 ![Voice mode configuration](assets/screenshots/03-voice-mode-configuration.png)
 
+### 4. Talk to the agent
+
+1. In the **Chat** pane, select **Start** and allow access to the microphone.
+2. When the status is **Listening…**, ask `How does speech recognition work?` out loud.
+3. When the status is **Speaking…**, the agent answers using text to speech. The **cc** button shows the prompt and the response as text.
+4. Ask a second question, `How does speech synthesis work?`, and end the session with the **X** icon to see the transcript.
+
+The speech session:
+
+![Voice session](assets/screenshots/04-voice-session.png)
+
+The transcript of the conversation:
+
+![Voice session transcript](assets/screenshots/05-voice-session-transcript.png)
