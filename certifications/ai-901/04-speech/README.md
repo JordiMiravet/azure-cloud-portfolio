@@ -23,3 +23,13 @@ The agent created:
 
 ![Agent created](assets/screenshots/01-agent-created.png)
 
+### 2. Test the agent with text
+
+1. In the **Chat** pane, send the prompt `What can you help me with?`.
+2. The agent answers according to its instructions.
+
+The first test with the default model returned the error `deployment_disabled: Instant inference quota is still being initialized for this subscription`. Deploying `gpt-4.1-mini` from **Browse more models** and selecting it for the agent solved it, as the exercise suggests.
+
+The agent's text response:
+
+![Agent text response](assets/screenshots/02-agent-text-response.png)
