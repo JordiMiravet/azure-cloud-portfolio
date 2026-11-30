@@ -58,3 +58,7 @@ The speech session:
 The transcript of the conversation:
 
 ![Voice session transcript](assets/screenshots/05-voice-session-transcript.png)
+
+### 5. Review the client code
+
+The **Call agent** option shows sample code for a client application. The code connects to the project to access the agent, streams audio for input and output, and uses audio devices such as the microphone and speakers, through the Azure Speech Voice Live SDK. It is not included here because it contains the project endpoint.
