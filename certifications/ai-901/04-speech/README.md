@@ -77,3 +77,12 @@ Deleting the resource group removes the Foundry resource, the project, the model
 
 The agent answered correctly in text mode. After enabling Voice mode, a speech session was held with it: the spoken questions were recognized, the answers were returned as speech, and the conversation transcript was displayed at the end.
 
+## Lessons Learned
+
+- Speech recognition converts spoken words into text and speech synthesis converts text into natural-sounding speech. Together they power voice-enabled applications.
+- Enabling Voice mode on an agent integrates Azure Speech Voice Live, which supports real-time conversations by voice without changing the agent's model or instructions.
+- The Voice mode configuration allows choosing the speech input and output settings and previewing voices before saving the agent.
+- A client application that uses the agent by voice needs the Voice Live SDK to connect to the project, stream audio, and use audio devices.
+- Model availability depends on the quota of the subscription: the default model returned a quota error, and deploying another `gpt` model from the catalog solved it.
+- Speech input works best in a quiet environment with a microphone or headset.
+- Deleting the resource group removes the project and everything it contains.
