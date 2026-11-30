@@ -33,3 +33,14 @@ The first test with the default model returned the error `deployment_disabled: I
 The agent's text response:
 
 ![Agent text response](assets/screenshots/02-agent-text-response.png)
+
+### 3. Enable Voice mode
+
+1. In the left pane, under the model selection, enable **Voice mode**.
+2. In the **Configuration** pane, review the default speech input and output settings and preview some voices. The voice used was TODO voice name.
+3. Close the pane and save the agent.
+
+The Voice mode configuration:
+
+![Voice mode configuration](assets/screenshots/03-voice-mode-configuration.png)
+
