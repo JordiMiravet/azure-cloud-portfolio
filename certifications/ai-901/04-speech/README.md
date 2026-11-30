@@ -62,3 +62,14 @@ The transcript of the conversation:
 ### 5. Review the client code
 
 The **Call agent** option shows sample code for a client application. The code connects to the project to access the agent, streams audio for input and output, and uses audio devices such as the microphone and speakers, through the Azure Speech Voice Live SDK. It is not included here because it contains the project endpoint.
+
+### 6. Clean up
+
+1. In the Azure portal, open the resource group used for the lab.
+2. Select **Delete resource group**.
+3. Type the resource group name to confirm and select **Delete**.
+
+Deleting the resource group removes the Foundry resource, the project, the model deployment, and the agent, which avoids unnecessary charges.
+
+![Resource group deleted](assets/screenshots/06-resource-group-deleted.png)
+
