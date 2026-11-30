@@ -86,3 +86,9 @@ The agent answered correctly in text mode. After enabling Voice mode, a speech s
 - Model availability depends on the quota of the subscription: the default model returned a quota error, and deploying another `gpt` model from the catalog solved it.
 - Speech input works best in a quiet environment with a microphone or headset.
 - Deleting the resource group removes the project and everything it contains.
+
+## References
+
+- [Official AI-901 lab instructions - Get started with speech in Microsoft Foundry](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/04a-speech.html)
+- [Exercise - Get started with speech in Microsoft Foundry (Microsoft Learn)](https://learn.microsoft.com/training/modules/get-started-speech-azure/5-exercise)
+- [Voice Live API overview (Microsoft Learn)](https://learn.microsoft.com/azure/ai-services/speech-service/voice-live)
