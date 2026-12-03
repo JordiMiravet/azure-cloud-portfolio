@@ -34,6 +34,9 @@ The agent's text response:
 
 ![Agent text response](assets/screenshots/02-agent-text-response.png)
 
+
+<!--
+
 > **Note:** The remaining steps of this lab (3, 4, and 5) could not be completed due to issues with the Microsoft Foundry model deployment and inference quota. The `deployment_disabled` error persisted even after attempting to deploy a different model. Therefore, the Voice mode configuration and speech interaction tests could not be performed. Step 6 was completed to delete the resource group and avoid unnecessary Azure charges.
 
 ### 3. Enable Voice mode
@@ -64,6 +67,8 @@ The transcript of the conversation:
 ### 5. Review the client code
 
 The **Call agent** option shows sample code for a client application. The code connects to the project to access the agent, streams audio for input and output, and uses audio devices such as the microphone and speakers, through the Azure Speech Voice Live SDK. It is not included here because it contains the project endpoint.
+
+-->
 
 ### 6. Clean up
 
