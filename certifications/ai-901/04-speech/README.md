@@ -34,6 +34,8 @@ The agent's text response:
 
 ![Agent text response](assets/screenshots/02-agent-text-response.png)
 
+> **Note:** The remaining steps of this lab (3, 4, and 5) could not be completed due to issues with the Microsoft Foundry model deployment and inference quota. The `deployment_disabled` error persisted even after attempting to deploy a different model. Therefore, the Voice mode configuration and speech interaction tests could not be performed. Step 6 was completed to delete the resource group and avoid unnecessary Azure charges.
+
 ### 3. Enable Voice mode
 
 1. In the left pane, under the model selection, enable **Voice mode**.
