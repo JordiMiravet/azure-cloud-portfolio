@@ -14,7 +14,7 @@ Model used: GPT-4.1-mini
 
 ### 1. Create a Foundry project and an agent
 
-1. Open [Microsoft Foundry](https://ai.azure.com) and create a project with a unique name. In **Advanced options**, set the Foundry resource name, the subscription, a new resource group named `TODO resource group name`, and a recommended region.
+1. Open [Microsoft Foundry](https://ai.azure.com) and create a project with a unique name. In **Advanced options**, set the Foundry resource name, the subscription, a new resource group, and a recommended region.
 2. On the **Home** page, create an agent named `speech-agent` with the **Text** interaction mode.
 3. Deploy a model from **Browse more models** and select it for the agent.
 4. Set these instructions and save: the agent provides information about AI and related topics and answers concisely and precisely.
@@ -42,7 +42,7 @@ The agent's text response:
 ### 3. Enable Voice mode
 
 1. In the left pane, under the model selection, enable **Voice mode**.
-2. In the **Configuration** pane, review the default speech input and output settings and preview some voices. The voice used was TODO voice name.
+2. In the **Configuration** pane, review the default speech input and output settings and preview some voices.
 3. Close the pane and save the agent.
 
 The Voice mode configuration:
